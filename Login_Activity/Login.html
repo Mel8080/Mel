@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="Login.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+</head>
+<body>
+<form onsubmit="return validateLogin(event)">
+    <h2>LOGIN FORM</h2>
+
+    <label for="email"> Email:</label>
+        <input type="text" id="email" placeholder="Enter your email: ">
+        <br>
+        <label for= "password"> Password:</label>
+        <input type="password" id= "password" placeholder="Enter your password">
+        <br><br>
+
+        <div id="Login">
+             <button type= "submit">Login</button>
+        </div>
+       
+</form>
+
+<script src="scripts.js" defer></script>
+</body>
+</html>

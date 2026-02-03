@@ -1,0 +1,59 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: peachpuff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: auto;
+    background: url('Nakama.jpg') no-repeat center;
+    background-size: cover;
+}
+form{
+    background: transparent;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: solid black;
+    width: 300px;
+    backdrop-filter: blur(2px);
+    opacity: blur(20px);
+
+}
+h2{
+    text-align: center;
+    color: snow;
+    margin-bottom: 25px;
+}
+label{
+    display: block;
+    margin-top: auto;
+    color: black;
+    font-weight: 500;
+}
+input {
+    width: 95%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid bisque;
+    border-radius: 10px;
+    transition: border-color 0.2;
+}
+input-focus{
+    border-color: aquamarine;
+}
+button{
+    margin-top: auto;
+    width: auto;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 50px;
+    font-size: 16px;
+    background: url('hat.jpg') no-repeat center;
+    background-size: cover;
+    
+}
+#Login :hover{
+    background: url("Mb.jpg") no-repeat center;
+    background-size: cover;
+    transition: 0.5s;
+}
